@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html><head><base target="_top"><?!= include('Styles'); ?></head>
+<body>
+<div class="app">
+  <aside class="sidebar" id="sidebar">
+    <div class="brand"><div class="brand-mark">S</div><div><b>SELLER<span>OS</span></b><small>BUSINESS CONTROL</small></div></div>
+    <div class="nav-label">WORKSPACE</div>
+    <nav id="nav">
+      <button class="nav-item active" data-page="dashboard">▦ <span>Overview</span></button>
+      <button class="nav-item" data-page="orders">▤ <span>Orders</span></button>
+      <button class="nav-item" data-page="products">▣ <span>Products</span></button>
+      <button class="nav-item" data-page="inventory">▥ <span>Inventory</span></button>
+      <button class="nav-item" data-page="customers">♙ <span>Customers</span></button>
+      <button class="nav-item" data-page="payments">₹ <span>Payments</span></button>
+      <button class="nav-item" data-page="expenses">↗ <span>Expenses</span></button>
+      <button class="nav-item" data-page="suppliers">♧ <span>Suppliers</span></button>
+      <button class="nav-item" data-page="shipments">⇢ <span>Shipments</span></button>
+      <button class="nav-item" data-page="reports">▧ <span>Reports & exports</span></button>
+      <button class="nav-item" data-page="activity">◷ <span>Activity log</span></button>
+    </nav>
+    <div class="sidebar-bottom"><div class="status-dot"></div><div><b>Google Sheets connected</b><small>Live data source</small></div></div>
+  </aside>
+  <main class="main">
+    <header class="topbar"><button class="mobile-menu" id="menuBtn">☰</button><div><div class="eyebrow">SELLER WORKSPACE</div><h1 id="pageTitle">Overview</h1></div><div class="top-actions"><span class="today" id="today"></span><button class="btn btn-primary" id="quickAdd">＋ Add new</button></div></header>
+    <section id="content"><div class="loading">Loading your business workspace…</div></section>
+  </main>
+</div>
+<div class="modal-backdrop" id="modal"><div class="modal"><div class="modal-head"><h2 id="modalTitle">Add record</h2><button class="icon-btn" id="closeModal">×</button></div><form id="recordForm"><div id="formFields" class="form-grid"></div><div class="modal-actions"><button type="button" class="btn btn-ghost" id="cancelModal">Cancel</button><button class="btn btn-primary" type="submit">Save record</button></div></form></div></div>
+<div class="modal-backdrop" id="invoiceModal"><div class="modal" id="invoicePrintArea"><div class="modal-head no-print"><h2>Bill</h2><button class="icon-btn" id="closeInvoiceModal">×</button></div><div id="invoiceContent"></div><div class="modal-actions no-print"><button type="button" class="btn btn-ghost" id="closeInvoiceBtn">Close</button><button type="button" class="btn btn-primary" id="printInvoiceBtn">🖨 Print / Save as PDF</button></div></div></div>
+<div class="toast" id="toast"></div>
+<?!= include('App'); ?>
+</body></html>
